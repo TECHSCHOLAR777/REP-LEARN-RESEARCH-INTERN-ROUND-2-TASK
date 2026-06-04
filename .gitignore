@@ -1,0 +1,45 @@
+# Python Cache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs & System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Large Datasets & Cache Directories
+data/
+dataset/
+datasets/
+cache/
+temp/
+*dataset*
+/kaggle/
+
+# Machine Learning Weights & Checkpoints (Large Files)
+*.pt
+*.pth
+*.ckpt
+*.h5
+checkpoints/
+checkpoint/
+wandb/
+runs/
+
+# Large Binary Documents & Drafts (Keep Repo Clean)
+Report draft.pdf
+latent_space_report_template.docx
+TECHNICAL_REPORT.md
